@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">IoTApp</string>
+
+    <!-- Splash -->
+    <string name="splash_title">IoTApp</string>
+    <string name="splash_subtitle">Aplicaciones Móviles para IoT</string>
+
+    <!-- Login -->
+    <string name="login_title">Inicio de Sesión</string>
+    <string name="login_hint_user">Usuario</string>
+    <string name="login_hint_password">Contraseña</string>
+    <string name="login_btn_start">Iniciar Sesión</string>
+    <string name="login_btn_register">Registrar cuenta</string>
+    <string name="login_btn_recover">Recuperar clave</string>
+    <string name="login_message_success">Inicio de sesión simulado correctamente.</string>
+    <string name="login_message_incomplete">Por favor, completa usuario y contraseña.</string>
+
+    <!-- Registrar -->
+    <string name="register_title">Registrar Cuenta</string>
+    <string name="register_hint_user">Usuario</string>
+    <string name="register_hint_email">Correo</string>
+    <string name="register_hint_password">Contraseña</string>
+    <string name="register_btn_create">Crear cuenta</string>
+    <string name="register_message_success">Cuenta registrada (simulado) para:</string>
+    <string name="register_message_incomplete">Completa usuario, correo y contraseña.</string>
+
+    <!-- Recuperar -->
+    <string name="recover_title">Recuperar Clave</string>
+    <string name="recover_hint_email">Correo</string>
+    <string name="recover_btn_send">Enviar</string>
+    <string name="recover_message_success">Se envió enlace de recuperación (simulado) a:</string>
+    <string name="recover_message_incomplete">Ingresa un correo válido.</string>
+
+    <!-- Conexión IoT simulada -->
+    <string name="iot_title">Conexión IoT</string>
+    <string name="iot_message">Conexión inalámbrica simulada establecida.\nBuenas prácticas: TLS, gestión de credenciales y separación de redes OT/IT (ISO/IEC 27001/27019).</string>
+</resources>
+
