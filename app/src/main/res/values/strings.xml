@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="default_web_client_id">292109629022-gb001ks2dg8emnrelaoc0tbpetej5i3.apps.googleusercontent.com</string>
+
     <!-- Nombre de la app -->
     <string name="app_name">IoTApp</string>
 
     <!-- Splash -->
     <string name="splash_title">IoTApp</string>
     <string name="splash_subtitle">Aplicaciones Móviles para IoT</string>
+
+    <!-- General -->
+    <string name="btn_back">Volver</string>
 
     <!-- Login -->
     <string name="login_title">Inicio de Sesión</string>
@@ -14,6 +19,7 @@
     <string name="login_btn_start">Iniciar Sesión</string>
     <string name="login_btn_register">Registrar cuenta</string>
     <string name="login_btn_recover">Recuperar clave</string>
+    <string name="login_btn_google">Iniciar sesión con Google</string>
     <string name="login_message_success">Inicio de sesión simulado correctamente.</string>
     <string name="login_message_incomplete">Por favor, completa usuario y contraseña.</string>
 
@@ -37,4 +43,3 @@
     <string name="iot_title">Conexión IoT</string>
     <string name="iot_message">Conexión inalámbrica simulada establecida.\nBuenas prácticas: TLS, gestión de credenciales y separación de redes OT/IT (ISO/IEC 27001/27019).</string>
 </resources>
-

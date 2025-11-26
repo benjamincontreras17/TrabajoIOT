@@ -7,6 +7,7 @@
     android:background="@android:color/white"
     android:padding="24dp">
 
+    <!-- TÍTULO -->
     <TextView
         android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
@@ -17,6 +18,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- USUARIO -->
     <EditText
         android:id="@+id/etUser"
         android:layout_width="0dp"
@@ -29,6 +31,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="16dp" />
 
+    <!-- CONTRASEÑA -->
     <EditText
         android:id="@+id/etPassword"
         android:layout_width="0dp"
@@ -41,34 +44,49 @@
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="12dp" />
 
+    <!-- INICIAR SESIÓN -->
     <Button
-        android:id="@+id/btnLogin"
+        android:id="@+id/btnNormalLogin"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="@string/login_btn_start"
+        android:text="Iniciar Sesión"
         app:layout_constraintTop_toBottomOf="@id/etPassword"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="16dp" />
+        android:layout_marginTop="16dp"/>
 
+    <!-- REGISTRAR CUENTA -->
     <Button
         android:id="@+id/btnGoRegister"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="@string/login_btn_register"
-        app:layout_constraintTop_toBottomOf="@id/btnLogin"
+        android:text="Registrar cuenta"
+        app:layout_constraintTop_toBottomOf="@id/btnNormalLogin"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="10dp" />
 
+    <!-- RECUPERAR CLAVE -->
     <Button
         android:id="@+id/btnGoRecover"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="@string/login_btn_recover"
+        android:text="Recuperar clave"
         app:layout_constraintTop_toBottomOf="@id/btnGoRegister"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="10dp" />
 
+    <!-- GOOGLE LOGIN -->
+    <Button
+        android:id="@+id/btnGoogleLogin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Iniciar sesión con Google"
+        app:layout_constraintTop_toBottomOf="@id/btnGoRecover"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
 </androidx.constraintlayout.widget.ConstraintLayout>
+

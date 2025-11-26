@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "292109629022",
+    "project_id": "iotapp-c2dda",
+    "storage_bucket": "iotapp-c2dda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292109629022:android:6b895c406df5001a5566cf",
+        "android_client_info": {
+          "package_name": "com.example.iotapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "292109629022-7vo5s2pc0u7njgshfginkgai1ism18i4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.iotapp",
+            "certificate_hash": "027962771a36b384eb1c8580f672fe724b93ebd4"
+          }
+        },
+        {
+          "client_id": "292109629022-g0o1oks2dg8merme1aco6tbpeetje5i3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSJu79hC6gTo6g54DaJ-lImnYZP6G8Gjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "292109629022-0v8tmq4lusa9sph4lokiuu5oda5ubb5r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

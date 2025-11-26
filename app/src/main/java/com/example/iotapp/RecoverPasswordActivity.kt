@@ -13,6 +13,7 @@ class RecoverPasswordActivity : AppCompatActivity() {
 
         val etEmailRec = findViewById<EditText>(R.id.etEmailRec)
         val btnSend = findViewById<Button>(R.id.btnSendRecover)
+        val btnBack = findViewById<Button>(R.id.btnBackRec)
 
         btnSend.setOnClickListener {
             val email = etEmailRec.text.toString().trim()
@@ -26,6 +27,11 @@ class RecoverPasswordActivity : AppCompatActivity() {
                 .setMessage(msg)
                 .setPositiveButton("Aceptar", null)
                 .show()
+        }
+
+        // Botón Volver
+        btnBack.setOnClickListener {
+            finish()
         }
     }
 }

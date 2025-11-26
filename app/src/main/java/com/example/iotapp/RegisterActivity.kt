@@ -15,6 +15,7 @@ class RegisterActivity : AppCompatActivity() {
         val etEmailReg = findViewById<EditText>(R.id.etEmailReg)
         val etPasswordReg = findViewById<EditText>(R.id.etPasswordReg)
         val btnRegister = findViewById<Button>(R.id.btnRegister)
+        val btnBack = findViewById<Button>(R.id.btnBackReg)
 
         btnRegister.setOnClickListener {
             val user = etUserReg.text.toString().trim()
@@ -31,6 +32,11 @@ class RegisterActivity : AppCompatActivity() {
                 .setMessage(msg)
                 .setPositiveButton("Aceptar", null)
                 .show()
+        }
+
+        // Botón Volver
+        btnBack.setOnClickListener {
+            finish()
         }
     }
 }
